@@ -1,0 +1,8 @@
+Steps for project:
+
+1.Look at the Problem(Check wheather supervised or Unsupervised Machine learning)
+2.Get the data(Kaggle)
+3.Cleaning,Visualizing,Feature Engineering,(preprocessing,(EDA))
+4.Prepare the data(ready data to feed for the model)
+5.Select the model  and train the model (40-50 accuray underfit,90-100 overfit,70-80 good)
+6.Deploy model(Launch,moiniter,Maintain)-mllogs website  for deployment

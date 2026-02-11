@@ -1,0 +1,35 @@
+Decision Tree:-It is best for unstable model
+*************
+
+For checking purity of split-entropy(larger datasets),giniIndex(smaller datasets)
+
+pure information gain :Feature Scaling
+
+Implememtataion of Decision Tree---> 1.ID3(if it have three branches)
+                                     2.CART(if have two branches)
+
+H(s)=1 (Impure split)
+H(s)=0(pure)
+
+
+
+pruning:
+*******
+     post pruning-After constructing the decision tree
+     pre pruning(using hyper parameters)-Before constructing the decision tree
+     
+--------------------------------------------------------------------------
+
+If we want the average of all the ml algo we use the ensemble learning
+pararel-Bagging
+sequential-Boosting
+
+Ensemble Learning|
+*****************|---->Bagging(Random Forest)
+                 |--->Boosting(Adaboost(classification),Gradient boosting,XGB,LightGD,catboosting(classification))
+----------------------------------------------------------------------------------------------------------------------------
+1.Regression models are evaluated using MAE, MSE, RMSE, and R².
+2.classification models are evaluated using Accuracy, Precision, Recall, F1-score, and ROC-AUC
+
+----------------------------------------------------------------------------------------------
+

@@ -1,0 +1,87 @@
+##Ensemble techniques
+
+Ensemble Techniqies are machine learning techniques which combines multiple model(weak learners) to produce a single,stronger and more accurate model then any individual model alone
+
+##Ensemble Techiques are Classified into two types
+**************************************************
+1.Bagging(Random forest)
+2.Booting(ada boost,gradient boost,trading booost)
+
+##Bagging
+*********
+
+Bagging is an emsemble technique where multiple models train on different random samples of datasets and their predictions are combined to produce a final result,
+Bagging is a boostrap aggregating
+
+## why do we need Bagging?
+***************************
+
+A single decision tree
+
+1.It have high varience
+2.Easily overfits
+3.Changes a lot if data changes slightly
+4.Make predictions more stable
+
+## How  Bagging Works?
+
+Bootstarp sampling:
+******************
+From original dataset,create multiple new datasets,each dataset is created by random sampling with replacements
+Each bootstrap dataset has same size as the original
+some datapoints repeat,some datapoints are left out.This is called out of bag samples
+
+Train multiple models:
+     1.Train one model for bootstrap datasets
+     2.Each tree is trained Independently
+     3.Mode predictions
+     4.i.For regression:take average
+       ii.for classification: majority vote
+     5.find output:Aggregate system is more predictable and stable
+
+why should be use Bagging?
+***************************
+1.when dataset is large and it undergoes overfitting
+2..Decsiion tree gives untable result
+
+*In bagging the model are trained in PARALLEL and Independently
+                                     ********
+----------------------------------------------------------------------------------------------------------------------------------------
+#Boostig
+*********
+         Boosting is an ensemble technique where each models are trained SEQUENTIALY and 
+         each new model focus more on the mistakes  made by the previous model
+         
+WHY Boosting?
+***********
+       Boosting converts many week learns into a storng learner
+
+HOW Boosting Works?
+******************
+       1.Train 1st weak model
+       2,Identify misclassified and highly error points
+       3.Give more importance to the misclassified points 
+       4.Train the most missclassified points
+       5.Repeat 
+       6.Combine all models into a final prediction
+
+
+
+    ASPECT             |                BAGGING                |           BOOSTING
+ ------------------------------------------------------------------------------------------                                                          
+  1.Training           |                Parallely              |            SEQUENTIALY   
+  ----------------------------------------------------------------------------------------   
+  2.Goal               |              Reduce  varience         |            Reduce bias
+  --------------------------------------------------------------------------------------------
+  3.Data Sampling      |                  Random Data          |            Error focused
+  --------------------------------------------------------------------------------------------
+  4.Overfitting        |                overfit reduces        |             Overfit nosiy data
+  -------------------------------------------------------------------------------------------
+
+
+  #Types of Boosting
+  *****************
+
+  1.Ada Boost:Focus on missclassfied points
+  2 GradientBoost:Resedual Errors
+  3. XE Boost :Optimized version
